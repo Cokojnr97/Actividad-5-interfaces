@@ -10,9 +10,11 @@ public class Main {
         espaciosCulturales.add(new JardinBotanico());
         
         for (EspacioCultural espacio : espaciosCulturales) {
-            espacio.mostrarLugar();
+
+            System.out.println("Lugar: " + espacio.obtenerNombreLugar());
             espacio.mostrarHorario();
-            espacio.obtenerRequisitoEntrada();
+            String requisito = espacio.obtenerRequisitoEntrada();
+            System.out.println("Requisito de entrada: " + requisito);
             espacio.realizarActividadPrincipal();
             System.out.println("---- ----------------------------- ----");
         }
